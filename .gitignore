@@ -1,0 +1,17 @@
+# Dependencies
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Local Environment Secrets
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+backend.zip
+frontend.zip
